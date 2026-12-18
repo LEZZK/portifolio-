@@ -12,7 +12,7 @@ const projects = [
   {
     number: '02', name: 'Teodor Distribuidor', type: 'SITE COMERCIAL · DISTRIBUIÇÃO',
     description: 'Presença digital para uma distribuidora, com foco em apresentar a empresa e aproximar a marca de seus clientes.',
-    url: 'https://teodordistribuidor.com.br/', tag: 'Comercial', visual: 'teodor', action: 'Visitar projeto'
+    url: 'https://teodor-distribuidor.vercel.app', tag: 'Comercial', visual: 'teodor', action: 'Visitar projeto'
   }
 ];
 
